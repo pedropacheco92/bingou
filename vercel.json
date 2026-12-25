@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "devCommand": "next dev --port $PORT",
+  "fluid": true,
+  "functions": {
+    "api/socket-io.ts": { "maxDuration": 300 }
+  }
+}

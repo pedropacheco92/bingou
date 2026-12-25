@@ -1,0 +1,49 @@
+:global(.info-wrap):has(.demo) {
+  width: min(100% - 32px, 1000px);
+}
+
+.demo {
+  scroll-margin-top: 20px;
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.screens figure {
+  margin: 0;
+}
+
+.screens figcaption {
+  font-weight: 850;
+  margin-bottom: 8px;
+}
+
+.screens a {
+  display: block;
+  overflow: hidden;
+  border: var(--border);
+  border-radius: 16px;
+  background: var(--paper);
+  cursor: zoom-in;
+}
+
+.screens img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .screens {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobile {
+    width: min(100%, 360px);
+  }
+}
