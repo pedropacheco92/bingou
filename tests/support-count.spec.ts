@@ -9,7 +9,7 @@ test('meta manual configurável e convite de apoio na terceira rodada concluída
 }) => {
   test.skip(!process.env.TEST_SUPPORT_URL, 'Use um build local com SUPPORT_URL configurada.')
   await host.goto('/')
-  const support = host.getByRole('link', { name: 'Apoie o Bingou' })
+  const support = host.getByRole('link', { name: 'Apoie o jogo' })
   await expect(support).toHaveAttribute('href', process.env.TEST_SUPPORT_URL!)
   const gameSocket = host.waitForEvent('websocket', {
     predicate: (socket) => new URL(socket.url()).searchParams.get('transport') === 'websocket',
@@ -55,7 +55,7 @@ test('meta manual configurável e convite de apoio na terceira rodada concluída
     await guest.getByText('Confirmar cartela').click()
     await expect(guest.getByText('0 de 1')).toBeVisible()
     const numbers = new Set((await guest.locator('.grid button').allTextContents()).map(Number))
-    const invite = guest.getByRole('complementary', { name: 'Curtindo o Bingou?' })
+    const invite = guest.getByRole('complementary', { name: 'Curtindo o jogo?' })
 
     await host.getByRole('button', { name: 'Nova rodada' }).click()
     await expect(host.getByText('Rodada 2', { exact: true })).toBeVisible()
@@ -73,9 +73,9 @@ test('meta manual configurável e convite de apoio na terceira rodada concluída
       expect(numbers.has(ball)).toBe(true)
       await expect(guest.locator('.latest-ball')).toHaveText(String(ball))
       await expect(guest.getByText('0 de 1')).toBeVisible()
-      await expect(guest.getByText('Você bingou!')).toHaveCount(0)
+      await expect(guest.getByText('Você ganhou!')).toHaveCount(0)
       await guest.getByRole('button', { name: String(ball), exact: true }).click()
-      await expect(guest.getByText('Você bingou!')).toBeVisible()
+      await expect(guest.getByText('Você ganhou!')).toBeVisible()
       await expect(guest.locator('.win-cell')).toHaveCount(1)
       if (round === 4) {
         await expect(invite.getByRole('link', { name: 'Apoiar via Pix' })).toHaveAttribute(

@@ -1,6 +1,8 @@
-# Bingou!
+# Bingo!
 
 Bingo de 75 bolas para jogar com amigos. Feito com Next.js, TypeScript, CSS e Socket.IO. Requer Node.js 22.18+ com suporte nativo a TypeScript. O projeto foi testado com Node 24.
+
+Jogue em [joguebingo.online](https://joguebingo.online/).
 
 ## Rodar localmente
 

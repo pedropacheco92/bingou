@@ -173,4 +173,4 @@ if (process.env.REDIS_URL || process.env.KV_URL) {
   }, 60_000).unref()
 }
 
-server.listen(port, () => console.log('Bingou! http://localhost:' + port))
+server.listen(port, () => console.log('Bingo! http://localhost:' + port))

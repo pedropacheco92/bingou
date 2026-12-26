@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import { maxTarget, modes, type Mode } from '../../../lib/rules'
-import { canonical } from '../../../lib/site'
+import { canonical, siteName } from '../../../lib/site'
 
 export const metadata: Metadata = {
-  title: 'Regras do bingo online de 75 bolas | Bingou!',
+  title: `Regras do bingo online de 75 bolas | ${siteName}`,
   description: 'Aprenda a jogar bingo de 75 bolas e veja exemplos de como ganhar nos modos Linha, Quatro cantos e Azarão.',
   alternates: canonical('/regras'),
 }

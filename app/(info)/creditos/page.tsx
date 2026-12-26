@@ -1,19 +1,19 @@
-import { canonical } from '../../../lib/site'
+import { canonical, siteName } from '../../../lib/site'
 import { company } from '../../footer'
 
-export const metadata = { title: 'Créditos • Bingou!', alternates: canonical('/creditos') }
+export const metadata = { title: `Créditos • ${siteName}`, alternates: canonical('/creditos') }
 
 export default function Credits() {
   return (
     <>
       <h1>Créditos</h1>
       <p>
-        O Bingou! é um projeto da <a href={company}>PachecoTech</a>, estúdio de engenharia de software de
+        O jogo é um projeto da <a href={company}>PachecoTech</a>, estúdio de engenharia de software de
         Pedro Pacheco.
       </p>
       <h2>Identidade visual</h2>
       <p>
-        As bolinhas 7 e 23 foram desenhadas para o Bingou! Usamos as fontes{' '}
+        As bolinhas 7 e 23 foram desenhadas para o jogo. Usamos as fontes{' '}
         <a href="https://fonts.google.com/specimen/Fredoka">Fredoka</a> e{' '}
         <a href="https://fonts.google.com/specimen/Nunito+Sans">Nunito Sans</a> e os ícones do{' '}
         <a href="https://lucide.dev/">Lucide</a>.

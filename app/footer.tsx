@@ -6,7 +6,7 @@ export function Footer({ inRoom = false, supportUrl }: { inRoom?: boolean; suppo
   const target = inRoom ? '_blank' : undefined
   return (
     <footer className="site-footer">
-      <nav aria-label="Sobre o Bingou">
+      <nav aria-label="Informações do jogo">
         <a href="/sobre" target={target} rel="noopener">
           Sobre
         </a>
@@ -25,7 +25,7 @@ export function Footer({ inRoom = false, supportUrl }: { inRoom?: boolean; suppo
       </nav>
       {supportUrl && (
         <a className="footer-support" href={supportUrl} target="_blank" rel="noopener noreferrer">
-          <span aria-hidden="true">☕</span> Apoie o Bingou
+          <span aria-hidden="true">☕</span> Apoie o jogo
         </a>
       )}
       <div className="byline">

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { CircleHelp, X } from 'lucide-react'
+import { siteName } from '../lib/site'
 
 function storage(kind: 'localStorage' | 'sessionStorage') {
   try {
@@ -83,7 +84,7 @@ export function Header({ children }: { children?: ReactNode }) {
   const [help, setHelp] = useState(false)
   return (
     <header>
-      <a className="logo" href="/" aria-label="Bingou! Início">
+      <a className="logo" href="/" aria-label={`${siteName} Início`}>
         <svg
           viewBox="0 0 44 44"
           width="42"
@@ -99,7 +100,7 @@ export function Header({ children }: { children?: ReactNode }) {
           />
           <path d="M20 19v3m6-3v3" strokeLinecap="round" />
         </svg>
-        <span>Bingou!</span>
+        <span>{siteName}</span>
       </a>
       {children ?? (
         <button className="help" onClick={() => setHelp(true)}>
@@ -123,7 +124,7 @@ export function Header({ children }: { children?: ReactNode }) {
               já saíram, a menos que o preenchimento automático esteja ligado.
             </li>
             <li>
-              <strong>Bingou!</strong>A sala anuncia quem completar o objetivo primeiro. No Azarão, vence a
+              <strong>Fim da rodada</strong>A sala anuncia quem completar o objetivo primeiro. No Azarão, vence a
               última cartela sem acertos.
             </li>
           </ol>

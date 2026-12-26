@@ -1,7 +1,7 @@
-import { canonical } from '../../../lib/site'
+import { canonical, siteName } from '../../../lib/site'
 import { company } from '../../footer'
 
-export const metadata = { title: 'Privacidade • Bingou!', alternates: canonical('/privacidade') }
+export const metadata = { title: `Privacidade • ${siteName}`, alternates: canonical('/privacidade') }
 
 export default function Privacy() {
   return (
@@ -18,7 +18,7 @@ export default function Privacy() {
       </p>
       <h2>O que fica no navegador</h2>
       <p>
-        O Bingou! salva um identificador aleatório por sala para recuperar sua cartela ou os controles de
+        O jogo salva um identificador aleatório por sala para recuperar sua cartela ou os controles de
         cantador. Se o armazenamento persistente estiver bloqueado, tentamos salvar o identificador apenas na
         aba atual.
       </p>

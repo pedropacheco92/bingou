@@ -1,4 +1,4 @@
-export const siteName = 'Bingou!'
+export const siteName = 'Bingo!'
 export const siteDescription =
   'Jogue bingo online grátis com amigos. Crie uma sala, convide pelo link e jogue no celular ou no computador, sem cadastro.'
 

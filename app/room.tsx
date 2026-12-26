@@ -35,6 +35,7 @@ import {
   type Mode,
   type Snapshot,
 } from '../lib/rules'
+import { siteName } from '../lib/site'
 import { applyUpdate } from '../lib/sync'
 import './room.css'
 import { Footer } from './footer'
@@ -182,7 +183,7 @@ export function Room({ code, supportUrl }: { code: string; supportUrl?: string }
         {finished && (
           <div className="panel winning stack" role="status">
             <Trophy size={37} />
-            <h2>{winners.length > 1 ? 'Empate!' : winners[0] === state.name ? 'Você bingou!' : 'Bingou!'}</h2>
+            <h2>{winners.length > 1 ? 'Empate!' : winners[0] === state.name ? 'Você ganhou!' : siteName}</h2>
             <p>
               {winners.join(' e ')} {winners.length > 1 ? 'venceram' : 'venceu'} no modo {modes[mode][0]}!
             </p>
@@ -404,7 +405,7 @@ function Invite({ code, close }: { code: string; close: () => void }) {
           <button
             className="btn"
             onClick={() =>
-              navigator.share({ title: 'Bingou!', text: 'Vem jogar bingo comigo!', url }).catch(() => {})
+              navigator.share({ title: siteName, text: 'Vem jogar bingo comigo!', url }).catch(() => {})
             }
           >
             <Share2 size={19} />

@@ -53,7 +53,7 @@ export function SupportNote({
     <aside className="panel support-note" aria-labelledby="support-heading">
       <div className="support-heading">
         <span aria-hidden="true">☕</span>
-        <h2 id="support-heading">Curtindo o Bingou?</h2>
+        <h2 id="support-heading">Curtindo o jogo?</h2>
       </div>
       <button
         type="button"

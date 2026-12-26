@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import { siteName } from '../../lib/site'
 import { supportUrl } from '../../lib/support'
 import { Room } from '../room'
 
 export const metadata: Metadata = {
-  title: 'Sala de bingo | Bingou!',
+  title: `Sala de bingo | ${siteName}`,
   description: 'Entre na sala e escolha sua cartela para jogar com seus amigos.',
   robots: { index: false, follow: false },
 }

@@ -4,7 +4,7 @@ import { Portal } from './portal'
 import { supportUrl } from '../lib/support'
 import { canonical, siteDescription, siteName, siteOrigin } from '../lib/site'
 
-const title = 'Bingo online grátis com amigos | Bingou!'
+const title = `Bingo online grátis com amigos | ${siteName}`
 
 export const metadata: Metadata = {
   title,

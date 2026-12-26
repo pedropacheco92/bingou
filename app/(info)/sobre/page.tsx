@@ -1,23 +1,23 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { canonical } from '../../../lib/site'
+import { canonical, siteName } from '../../../lib/site'
 import caller from '../../../public/demonstracao/tela-do-cantador.jpg'
 import mobileCard from '../../../public/demonstracao/cartela-no-celular.jpg'
 import { company } from '../../footer'
 import styles from './demo.module.css'
 
 export const metadata: Metadata = {
-  title: 'Sobre o Bingou! | Bingo online com amigos',
-  description: 'Veja a tela do cantador e a cartela de quem joga bingo online com amigos no Bingou.',
+  title: `Sobre o jogo | ${siteName}`,
+  description: 'Veja a tela do cantador e a cartela de quem joga bingo online com amigos.',
   alternates: canonical('/sobre'),
 }
 
 export default function About() {
   return (
     <>
-      <h1>Sobre o Bingou!</h1>
+      <h1>Sobre o jogo</h1>
       <p>
-        O Bingou! é um bingo gratuito da <a href={company}>PachecoTech</a> para jogar com amigos e família.
+        Este é um bingo gratuito da <a href={company}>PachecoTech</a> para jogar com amigos e família.
         Cada pessoa usa o próprio celular e uma delas fica responsável por cantar as bolas. Dá para jogar na
         mesma mesa ou em uma chamada de vídeo.
       </p>

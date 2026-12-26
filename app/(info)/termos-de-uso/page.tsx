@@ -1,12 +1,12 @@
-import { canonical } from '../../../lib/site'
-export const metadata = { title: 'Termos de uso • Bingou!', alternates: canonical('/termos-de-uso') }
+import { canonical, siteName } from '../../../lib/site'
+export const metadata = { title: `Termos de uso • ${siteName}`, alternates: canonical('/termos-de-uso') }
 
 export default function Terms() {
   return (
     <>
       <h1>Termos de uso</h1>
       <p>
-        O Bingou! é um jogo recreativo gratuito da PachecoTech. Não cobramos pelas cartelas e não oferecemos
+        Este é um jogo recreativo gratuito da PachecoTech. Não cobramos pelas cartelas e não oferecemos
         apostas ou prêmios de valor econômico.
       </p>
       <h2>Convivência na sala</h2>
